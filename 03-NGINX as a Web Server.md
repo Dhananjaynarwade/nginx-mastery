@@ -8,3 +8,8 @@ Learn how to use NGINX to serve static content such as HTML, CSS, JavaScript, an
  
 - A web server is software (often running on a dedicated computer or virtual machine) that stores website files and delivers them to browsers or other clients over HTTP or HTTPS
 - A ***web server stores*** and delivers web content to users over the internet, primarily using HTTP or HTTPS. An HTTP server specifically focuses on handling HTTP requests and responses between the client and the server.
+- <img width="1586" height="992" alt="image" src="https://github.com/user-attachments/assets/a2957a7d-e17d-42fd-a5da-454d084fd8d8" />
+
+
+
+
