@@ -2,6 +2,12 @@
 # 🏗️ **Section 2 · NGINX Architecture.**
 <img width="1830" height="2040" alt="image" src="https://github.com/user-attachments/assets/c92fdf2e-6e63-43f8-9cb4-40a67bf0f9e8" />
 
+# Why Nginx Is So Fast (Architecture)
+
+Traditional web servers (like older versions of Apache) create a new thread or process for every single user connection, which quickly eats up RAM when traffic spikes. Nginx uses an event-driven, asynchronous, non-blocking architecture:
+• Master Process. One main process reads your configuration files (usually located in /etc/nginx/nginx.conf), binds to ports (like 80 and 443), and manages the worker processes.
+• Worker Processes. Typically set to one per CPU core, each worker handles thousands of concurrent connections inside a single thread using an event loop. If one request is waiting on a database or disk read, the worker immediately moves on to serve other users instead of sitting idle
+
 ## 🔄 How Does the Event Loop Work?
 
 The event loop allows a single NGINX worker to handle
