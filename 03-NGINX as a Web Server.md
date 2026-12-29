@@ -17,5 +17,23 @@ Learn how to use NGINX to serve static content such as HTML, CSS, JavaScript, an
 
 ---
 
+# Whenever you install nginx, by default nginx creates a default folder for you and that folder is cd /etc/nginx
+
+## cd /etc/nginx
+<img width="940" height="349" alt="image" src="https://github.com/user-attachments/assets/3f1e88e4-449f-4265-a24e-a837ca3e65ab" />
+
+
+ ## cd sites-avaiable/
+
+<img width="940" height="108" alt="image" src="https://github.com/user-attachments/assets/b9d31d56-4c34-4f2a-a778-85be99473a72" />
+
+## ls
+<img width="940" height="67" alt="image" src="https://github.com/user-attachments/assets/aa573762-2c43-4136-9bf1-7f294e39324b" />
+
+
+
+## sudo vim default
+<img width="940" height="67" alt="image" src="https://github.com/user-attachments/assets/2f7bf9c8-1051-4623-b0a0-da75a107e59e" />
+
 
 
