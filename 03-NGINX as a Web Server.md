@@ -36,4 +36,9 @@ Learn how to use NGINX to serve static content such as HTML, CSS, JavaScript, an
 <img width="940" height="67" alt="image" src="https://github.com/user-attachments/assets/2f7bf9c8-1051-4623-b0a0-da75a107e59e" />
 
 
+### to check the file
+## sudo vim default 
+<img width="753" height="527" alt="image" src="https://github.com/user-attachments/assets/bf189498-7c04-4a13-a966-4413989651e8" />
+
+
 
