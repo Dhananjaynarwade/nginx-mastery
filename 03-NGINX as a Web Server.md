@@ -17,7 +17,7 @@ Learn how to use NGINX to serve static content such as HTML, CSS, JavaScript, an
 
 ---
 
-# Whenever you install nginx, by default nginx creates a default folder for you and that folder is cd /etc/nginx
+## Whenever you install nginx, by default nginx creates a default folder for you and that folder is cd /etc/nginx
 
 ## cd /etc/nginx
 <img width="940" height="349" alt="image" src="https://github.com/user-attachments/assets/3f1e88e4-449f-4265-a24e-a837ca3e65ab" />
